@@ -5,4 +5,6 @@ You'll find everything you need to use the YELLOWNET client ;
 - maybe more soon...
 
 **CONTRIBUTORS ARE WELCOME!**
-Check out the "Get Started" page !
+## Good to start :
+- [Get Started](https://github.com/Oxey405/yellownet-client/wiki/Get-Started)
+- [Library Reference](https://github.com/Oxey405/yellownet-client/wiki/Library-reference)
